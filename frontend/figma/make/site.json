@@ -1,0 +1,10 @@
+{
+  "description": "Connects pet owners, finders, vets, shops, and shelters to manage pet care, share urgent details, and reunite lost pets with their families.",
+  "robots": {
+    "index": false
+  },
+  "accessibility": {
+    "addBypassLinks": false,
+    "ignoreReducedMotion": false
+  }
+}
