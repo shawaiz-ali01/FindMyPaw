@@ -1,0 +1,7 @@
+Django==5.2.20
+djangorestframework==3.18.3
+django-cors-headers==4.9.0
+psycopg[binary]==3.3.9
+qrcode==8.2
+pillow==13.0.0
+requests==2.34.2
